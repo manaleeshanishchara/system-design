@@ -18,7 +18,7 @@ public class Q03NamesStartingWith {
         // TODO: write logic using streams
         List<String> nameStartWith = names.stream()
                                             .filter(n -> n!=null && !n.isEmpty())
-                                            .filter(n -> Character.toLowerCase(n.charAt(0)) == letter)
+                                            .filter(n -> Character.toLowerCase(n.charAt(0)) == Character.toLowerCase(letter))
                                             .toList();
         
         return nameStartWith;

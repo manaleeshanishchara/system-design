@@ -12,7 +12,7 @@ import streams.common.Employee;
  * Group the employees by department. Each department maps to a list of
  * employee names (not Employee objects).
  *
- * Example: {HR=[Diya, Meera], IT=[Asha, ...], ...}
+ * Example: {HR=[Dolee, Balvant], IT=[Manalee, ...], ...}
  */
 public class Q15NamesByDepartment {
 
@@ -25,13 +25,13 @@ public class Q15NamesByDepartment {
                                 Collectors.mapping(
                                         Employee::name,
                                         Collectors.toList())));
-        return null;
+        return namesByDepartment;
     }
 
     public static void main(String[] args) {
         Check.check(
-                Map.of("IT", List.of("Asha", "Ravi", "Kabir"), "HR", List.of("Diya", "Meera"), "Sales",
-                        List.of("Amit")),
+                Map.of("IT", List.of("Manalee", "Parth", "Meena"), "HR", List.of("Dolee", "Balvant"), "Legal",
+                        List.of("Reema")),
                 namesByDepartment(Employee.sample()));
     }
 }

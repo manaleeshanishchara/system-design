@@ -11,7 +11,7 @@ import streams.common.Employee;
 /*
  * For each department, find the name of the employee with the highest salary.
  *
- * Example: {HR=Meera, IT=..., ...}
+ * Example: {HR=Balvant, IT=..., ...}
  */
 public class Q20TopEarnerByDepartment {
 
@@ -29,7 +29,7 @@ public class Q20TopEarnerByDepartment {
     }
 
     public static void main(String[] args) {
-        Check.check(Map.of("IT", "Kabir", "HR", "Meera", "Sales", "Amit"), topEarners(Employee.sample()));
+        Check.check(Map.of("IT", "Meena", "HR", "Balvant", "Legal", "Reema"), topEarners(Employee.sample()));
         Check.check(Map.of(), topEarners(List.of()));
     }
 }

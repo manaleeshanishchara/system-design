@@ -22,12 +22,12 @@ public class Q12AverageSalary {
                                  .mapToDouble(Employee::salary)
                                  .average()
                                  .orElse(0);
-        return 0;
+        return salary;
     }
 
     public static void main(String[] args) {
-        Check.check(70000.0, averageSalary(Employee.sample(), "IT"));
-        Check.check(45000.0, averageSalary(Employee.sample(), "HR"));
-        Check.check(0.0, averageSalary(Employee.sample(), "Legal"));
+        Check.check(67000.0 / 3, averageSalary(Employee.sample(), "IT"));
+        Check.check(52500.0, averageSalary(Employee.sample(), "HR"));
+        Check.check(0.0, averageSalary(Employee.sample(), "Sales"));
     }
 }

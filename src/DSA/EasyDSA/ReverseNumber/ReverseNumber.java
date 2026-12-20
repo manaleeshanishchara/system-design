@@ -5,15 +5,20 @@ public class ReverseNumber {
     static int reverse(int n) {
         // TODO: write logic
 
-        int reversed = 0;
+        long reversed = 0;
 
-        while (n > 0) {
+        while (n != 0) {
             int lastDigit = n % 10;
             reversed = reversed * 10 + lastDigit;
             n = n / 10;
         }
 
-        return reversed;
+        // Return 0 if the answer is too big for an int
+        if (reversed > Integer.MAX_VALUE || reversed < Integer.MIN_VALUE) {
+            return 0;
+        }
+
+        return (int) reversed;
     }
 
     public static void main(String[] args) {

@@ -35,7 +35,7 @@ class Cart {
     }
 
     private void validate(int quantity) {
-        if (quantity < 0) {
+        if (quantity <= 0) {
             throw new IllegalStateException("Quantity should be greater than 0");
         }
     }

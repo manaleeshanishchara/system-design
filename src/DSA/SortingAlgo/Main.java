@@ -235,9 +235,12 @@ class HeapSort {
  * Time: O(n + k) where k = value range
  * Space: O(n + k)
  * Works for any int range (handles negatives via a min offset), best when k is
- * not much larger than n.
+ * not much larger than n. If k is above MAX_RANGE, the count array would be too
+ * big, so it uses MergeSort instead.
  */
 class CountingSort {
+    private static final int MAX_RANGE = 10_000_000;
+
     public static void sort(int[] arr) {
         if (arr.length == 0) {
             return;
@@ -254,7 +257,13 @@ class CountingSort {
             }
         }
 
-        int range = max - min + 1;
+        long valueRange = (long) max - min + 1;
+        if (valueRange > MAX_RANGE) {
+            MergeSort.mergeSort(arr, 0, arr.length - 1);
+            return;
+        }
+
+        int range = (int) valueRange;
         int[] count = new int[range];
         for (int value : arr) {
             count[value - min]++;
@@ -353,7 +362,7 @@ class BucketSort {
 
         long range = (long) max - min + 1;
         for (int value : arr) {
-            int bucketIndex = (int) ((long) (value - min) * bucketCount / range);
+            int bucketIndex = (int) (((long) value - min) * bucketCount / range);
             if (bucketIndex >= bucketCount) {
                 bucketIndex = bucketCount - 1;
             }

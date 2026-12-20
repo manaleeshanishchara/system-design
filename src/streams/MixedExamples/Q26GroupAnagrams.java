@@ -2,6 +2,7 @@ package streams.MixedExamples;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -24,7 +25,9 @@ public class Q26GroupAnagrams {
                         char[] chars = word.toCharArray();
                         Arrays.sort(chars);
                         return new String(chars);
-                    }
+                    },
+                    LinkedHashMap::new,
+                    Collectors.toList()
                 )).values()
         );
     }

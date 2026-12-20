@@ -17,7 +17,7 @@ public class Q35MostFrequentWord {
     static Optional<String> mostFrequent(List<String> words) {
         // TODO: write logic using streams
         return words.stream()
-                .collect(Collectors.groupingBy(n->n, Collectors.counting()))
+                .collect(Collectors.groupingBy(n->n, LinkedHashMap::new, Collectors.counting()))
                 .entrySet().stream()
                 .max(Map.Entry.comparingByValue())
                 .map(Map.Entry::getKey);

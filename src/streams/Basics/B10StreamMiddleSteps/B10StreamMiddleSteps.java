@@ -23,7 +23,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().filter(n -> n > limit).toList();
     static List<Integer> biggerThan(List<Integer> numbers, int limit) {
-        // TODO: write your code
         return numbers.stream().filter(n -> n > limit).toList();
     }
 
@@ -34,7 +33,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return names.stream().map(String::toUpperCase).toList();
     static List<String> toUpperCase(List<String> names) {
-        // TODO: write your code
         return names.stream().map(String::toUpperCase).toList();
     }
 
@@ -45,7 +43,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return teams.stream().flatMap(List::stream).toList();
     static List<String> allPlayers(List<List<String>> teams) {
-        // TODO: write your code
         return teams.stream().flatMap(List::stream).toList();
     }
 
@@ -56,7 +53,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().distinct().toList();
     static List<Integer> withoutRepeats(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().distinct().toList();
     }
 
@@ -67,7 +63,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().sorted().toList();
     static List<Integer> inOrder(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().sorted().toList();
     }
 
@@ -78,7 +73,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().limit(count).toList();
     static List<Integer> firstFew(List<Integer> numbers, int count) {
-        // TODO: write your code
         return numbers.stream().limit(count).toList();
     }
 
@@ -89,7 +83,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().skip(count).toList();
     static List<Integer> withoutFirst(List<Integer> numbers, int count) {
-        // TODO: write your code
         return numbers.stream().skip(count).toList();
     }
  
@@ -101,7 +94,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().takeWhile(n -> n < 5).toList();
     static List<Integer> untilBig(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().takeWhile(n -> n < 5).toList();
     }
 
@@ -113,7 +105,6 @@ public class B10StreamMiddleSteps {
     // Answer:
     // return numbers.stream().dropWhile(n -> n < 5).toList();
     static List<Integer> fromFirstBig(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().dropWhile(n -> n < 5).toList();
     }
 

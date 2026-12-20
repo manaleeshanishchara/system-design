@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q33PrimeNumbers {
 
     static List<Integer> primesUpTo(int limit) {
-        // TODO: write logic using streams
         return IntStream.rangeClosed(2, limit)
                 .filter(n -> IntStream.rangeClosed(2, (int) Math.sqrt(n)).noneMatch(i -> n % i == 0))
                 .boxed()

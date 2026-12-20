@@ -13,7 +13,6 @@ import streams.common.Check;
 public class Q04LongWordsUppercase {
 
     static List<String> longWordsUppercase(List<String> words) {
-        // TODO: write logic using streams
         List<String> wordsToUppercase = words.stream()
                                             .filter(n -> n.length() > 3)          
                                             .map(n -> n.toUpperCase())

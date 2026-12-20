@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q25FindDuplicates {
 
     static List<Integer> duplicates(List<Integer> numbers) {
-        // TODO: write logic using streams
         return numbers.stream()
                 .collect(Collectors.groupingBy(n -> n, LinkedHashMap::new ,Collectors.counting()))
                 .entrySet().stream()

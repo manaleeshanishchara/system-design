@@ -22,7 +22,6 @@ public class B12Collectors {
     // Answer:
     // return numbers.stream().collect(Collectors.toSet());
     static Set<Integer> uniqueNumbers(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().collect(Collectors.toSet());
     }
 
@@ -34,7 +33,6 @@ public class B12Collectors {
     // return words.stream()
     // .collect(Collectors.toMap(word -> word, word -> word.length()));
     static Map<String, Integer> wordLengths(List<String> words) {
-        // TODO: write your code
         return words.stream().collect(Collectors.toMap(word -> word, word -> word.length()));
     }
 
@@ -47,7 +45,6 @@ public class B12Collectors {
     // return words.stream()
     // .collect(Collectors.toMap(word -> word, word -> 1, (a, b) -> a + b));
     static Map<String, Integer> countWithToMap(List<String> words) {
-        // TODO: write your code
         return words.stream()
                     .collect(
                         Collectors.toMap(
@@ -63,7 +60,6 @@ public class B12Collectors {
     // Answer:
     // return names.stream().collect(Collectors.joining(", ", "[", "]"));
     static String joinNames(List<String> names) {
-        // TODO: write your code
         return names.stream().collect(Collectors.joining(", ", "[","]"));
     }
 
@@ -74,7 +70,6 @@ public class B12Collectors {
     // Answer:
     // return words.stream().collect(Collectors.groupingBy(String::length));
     static Map<Integer, List<String>> groupByLength(List<String> words) {
-        // TODO: write your code
         return words.stream().collect(Collectors.groupingBy(String::length));
     }
 
@@ -90,8 +85,11 @@ public class B12Collectors {
     // LinkedHashMap::new,
     // Collectors.toList()));
     static Map<Character, List<String>> groupInOrder(List<String> words) {
-        // TODO: write your code
-        return null;
+        return words.stream()
+                .collect(Collectors.groupingBy(
+                        word -> word.charAt(0),
+                        LinkedHashMap::new,
+                        Collectors.toList()));
     }
 
     // 7. counting
@@ -102,7 +100,6 @@ public class B12Collectors {
     // return numbers.stream()
     // .collect(Collectors.groupingBy(n -> n, Collectors.counting()));
     static Map<Integer, Long> countNumbers(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream()
                       .collect(
                         Collectors.groupingBy(n->n , Collectors.counting())
@@ -118,7 +115,6 @@ public class B12Collectors {
     // Employee::department,
     // Collectors.mapping(Employee::name, Collectors.toList())));
     static Map<String, List<String>> namesByDepartment(List<Employee> employees) {
-        // TODO: write your code
         return employees.stream()
                         .collect(
                             Collectors.groupingBy(
@@ -135,8 +131,7 @@ public class B12Collectors {
     // Answer:
     // return marks.stream().collect(Collectors.partitioningBy(m -> m >= 40));
     static Map<Boolean, List<Integer>> passedAndFailed(List<Integer> marks) {
-        // TODO: write your code
-        return null;
+        return marks.stream().collect(Collectors.partitioningBy(m -> m >= 40));
     }
 
     // 10. summingInt
@@ -146,7 +141,6 @@ public class B12Collectors {
     // Answer:
     // return words.stream().collect(Collectors.summingInt(String::length));
     static int totalLetters(List<String> words) {
-        // TODO: write your code
         return words.stream().collect(Collectors.summingInt(String::length));
     }
 
@@ -157,7 +151,6 @@ public class B12Collectors {
     // Answer:
     // return words.stream().collect(Collectors.averagingInt(String::length));
     static double averageLength(List<String> words) {
-        // TODO: write your code
         return words.stream().collect(Collectors.averagingDouble(String::length));
     }
 

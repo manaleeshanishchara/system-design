@@ -3,23 +3,18 @@ package DSA.EasyDSA.AreaCalculator;
 public class AreaCalculator {
 
     static double areaOfCircle(double radius) {
-        // TODO: write logic
         return Math.PI * radius * radius;
     }
 
     static double areaOfRectangle(double length, double width) {
-        // TODO: write logic
-
         return length * width;
     }
 
     static double areaOfTriangle(double base, double height) {
-        // TODO: write logic
         return (base * height) / 2;
     }
 
     static double areaOfSquare(double side) {
-        // TODO: write logic
         return side * side;
     }
 

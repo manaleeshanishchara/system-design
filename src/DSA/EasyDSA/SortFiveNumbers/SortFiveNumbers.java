@@ -5,8 +5,6 @@ import java.util.Arrays;
 public class SortFiveNumbers {
 
     static void sort(int[] arr) {
-        // TODO: write logic (manually, no Arrays.sort)
-
         for (int i = 0; i < arr.length - 1; i++) {
             boolean flag = true;
             for (int j = 0; j < arr.length - 1 - i; j++) {

@@ -16,7 +16,6 @@ import streams.common.Employee;
 public class Q22SecondHighestSalary {
 
     static Optional<Double> secondHighestSalary(List<Employee> employees) {
-        // TODO: write logic using streams
         return employees.stream()
                 .map(Employee::salary)
                 .distinct()

@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q03NamesStartingWith {
 
     static List<String> namesStartingWith(List<String> names, char letter) {
-        // TODO: write logic using streams
         List<String> nameStartWith = names.stream()
                                             .filter(n -> n!=null && !n.isEmpty())
                                             .filter(n -> Character.toLowerCase(n.charAt(0)) == Character.toLowerCase(letter))

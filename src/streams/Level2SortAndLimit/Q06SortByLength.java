@@ -20,7 +20,6 @@ import streams.common.Check;
 public class Q06SortByLength {
 
     static List<String> sortByLength(List<String> words) {
-        // TODO: write logic using streams
         List<String> sortByLength = words.stream()
                                          .sorted(Comparator.comparingInt(String::length).thenComparing(Comparator.naturalOrder()))
                                          .toList();

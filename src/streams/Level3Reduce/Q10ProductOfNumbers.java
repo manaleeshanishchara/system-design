@@ -12,7 +12,6 @@ import streams.common.Check;
 public class Q10ProductOfNumbers {
 
     static int product(List<Integer> numbers) {
-        // TODO: write logic using streams
         int product = numbers.stream()
                                 .reduce(1, (a,b) -> a*b);
         return product;

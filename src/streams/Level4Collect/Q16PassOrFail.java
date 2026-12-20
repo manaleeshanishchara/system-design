@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q16PassOrFail {
 
     static Map<Boolean, List<Integer>> passOrFail(List<Integer> marks) {
-        // TODO: write logic using streams
         Map<Boolean, List<Integer>> passOrFail = marks.stream()
                             .collect(
                                 Collectors.partitioningBy(

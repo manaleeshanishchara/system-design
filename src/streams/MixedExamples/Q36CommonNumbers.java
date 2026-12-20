@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q36CommonNumbers {
 
     static List<Integer> common(List<Integer> first, List<Integer> second) {
-        // TODO: write logic using streams
         return first.stream()
                 .distinct()
                 .filter(second::contains)

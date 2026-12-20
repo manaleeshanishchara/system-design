@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q02SquareNumbers {
 
     static List<Integer> squares(List<Integer> numbers) {
-        // TODO: write logic using streams
         List<Integer> squares = numbers.stream().map(n -> n*n).collect(Collectors.toList());
         return squares;
     }

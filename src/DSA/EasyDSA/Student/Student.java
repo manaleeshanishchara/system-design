@@ -7,14 +7,12 @@ public class Student {
     private double marks;
 
     public Student(String name, int roll, double marks) {
-        // TODO: write logic
         this.name = name;
         this.roll = roll;
         this.marks = marks;
     }
 
     void display() {
-        // TODO: write logic
         System.out.println("name " + this.name);
         System.out.println("roll " + this.roll);
         System.out.println("marks " + this.marks);

@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q29RankPlayers {
 
     static List<String> rank(Map<String, Integer> scores) {
-        // TODO: write logic using streams
         return scores.entrySet().stream()
                 .sorted(Map.Entry.<String, Integer>comparingByValue(Comparator.reverseOrder())
                         .thenComparing(Map.Entry.comparingByKey()))

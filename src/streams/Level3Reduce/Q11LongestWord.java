@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q11LongestWord {
 
     static Optional<String> longestWord(List<String> words) {
-        // TODO: write logic using streams
         Optional<String> longestWord = words.stream()
                                             .reduce((a, b) -> a.length() >= b.length() ? a : b);
 

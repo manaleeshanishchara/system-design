@@ -12,7 +12,6 @@ import streams.common.Check;
 public class Q17FlattenLists {
 
     static List<Integer> flatten(List<List<Integer>> lists) {
-        // TODO: write logic using streams
         List<Integer> flattenList = lists.stream()
                                         .flatMap(List::stream)
                                         .toList();

@@ -21,7 +21,6 @@ public class B06Arrays {
     // Answer:
     // return Arrays.toString(numbers);
     static String toText(int[] numbers) {
-        // TODO: write your code
         return Arrays.toString(numbers);
     }
 
@@ -33,7 +32,6 @@ public class B06Arrays {
     // Arrays.sort(numbers);
     // return numbers;
     static int[] sortNumbers(int[] numbers) {
-        // TODO: write your code
         Arrays.sort(numbers);
         return numbers;
     }
@@ -47,10 +45,9 @@ public class B06Arrays {
     // Arrays.fill(result, value);
     // return result;
     static int[] filledArray(int length, int value) {
-        // TODO: write your code
         int[] result = new int[length];
         Arrays.fill(result, value);
-        return null;
+        return result;
     }
 
     // 4. copyOf
@@ -60,7 +57,6 @@ public class B06Arrays {
     // Answer:
     // return Arrays.copyOf(numbers, length);
     static int[] copyWithLength(int[] numbers, int length) {
-        // TODO: write your code
         return Arrays.copyOf(numbers, length);
     }
 
@@ -71,7 +67,6 @@ public class B06Arrays {
     // Answer:
     // return Arrays.copyOfRange(numbers, start, end);
     static int[] copyPart(int[] numbers, int start, int end) {
-        // TODO: write your code
         return Arrays.copyOfRange(numbers, start, end);
     }
 
@@ -82,7 +77,6 @@ public class B06Arrays {
     // Answer:
     // return Arrays.asList(names);
     static List<String> arrayToList(String[] names) {
-        // TODO: write your code
         return Arrays.asList(names);
     }
 

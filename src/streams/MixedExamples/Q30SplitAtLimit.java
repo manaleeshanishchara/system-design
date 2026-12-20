@@ -15,14 +15,12 @@ import streams.common.Check;
 public class Q30SplitAtLimit {
 
     static List<Integer> beforeLimitCrossed(List<Integer> readings, int limit) {
-        // TODO: write logic using streams
         return readings.stream()
                 .takeWhile(temp -> temp <= limit)
                 .toList();
     }
 
     static List<Integer> fromLimitCrossed(List<Integer> readings, int limit) {
-        // TODO: write logic using streams
         return readings.stream()
                 .dropWhile(temp -> temp <= limit)
                 .toList();

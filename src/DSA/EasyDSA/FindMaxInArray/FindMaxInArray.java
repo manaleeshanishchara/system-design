@@ -3,7 +3,6 @@ package DSA.EasyDSA.FindMaxInArray;
 public class FindMaxInArray {
 
     static int findMax(int[] arr) {
-        // TODO: write logic
         if (arr == null || arr.length == 0) {
             throw new IllegalArgumentException();
         }

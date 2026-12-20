@@ -15,7 +15,6 @@ import streams.common.Employee;
 public class Q27TotalSalaryByDepartment {
 
     static Map<String, Double> totalSalaryByDepartment(List<Employee> employees) {
-        // TODO: write logic using streams
         return employees.stream()
                 .collect(Collectors.groupingBy(
                     Employee::department,

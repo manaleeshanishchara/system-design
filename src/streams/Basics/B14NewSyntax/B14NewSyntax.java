@@ -27,7 +27,6 @@ public class B14NewSyntax {
     // names.add(name);
     // return names;
     static List<String> listWithOneName(String name) {
-        // TODO: write your code 
         var names = new ArrayList<String>();
         names.add(name);
         return names;
@@ -44,7 +43,6 @@ public class B14NewSyntax {
     //     default -> "Weekday";
     // };
     static String dayType(String day) {
-        // TODO: write your code
         return switch(day){
             case "SAT", "SUN" -> "Weekend";
             default -> "Weekday";
@@ -62,7 +60,6 @@ public class B14NewSyntax {
     //         Welcome to Java
     //         """;
     static String welcomeMessage() {
-        // TODO: write your code
         return """
                Dear Asha
                Welcome to Java 
@@ -79,7 +76,6 @@ public class B14NewSyntax {
     // }
     // return new Student(name, marks).toString();
     static String studentText(String name, int marks) {
-        // TODO: write your code
         record Student(String name, int marks){
 
         }
@@ -97,7 +93,6 @@ public class B14NewSyntax {
     // }
     // return "not text";
     static String upperCaseIfText(Object value) {
-        // TODO: write your code
         if(value instanceof String text){
             return text.toUpperCase();
         }

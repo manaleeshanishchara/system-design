@@ -12,7 +12,6 @@ import streams.common.Check;
 public class Q09SumOfNumbers {
 
     static int sum(List<Integer> numbers) {
-        // TODO: write logic using streams
         int sum = numbers.stream()
                          .reduce(0, (a,b) -> a+b);
 

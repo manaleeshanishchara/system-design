@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q39SplitIntoChunks {
 
     static List<List<Integer>> chunks(List<Integer> numbers, int size) {
-        // TODO: write logic using streams
         return IntStream.range(0, (numbers.size() + size - 1) / size)
                 .mapToObj(i -> numbers.subList(i * size, Math.min((i + 1) * size, numbers.size())))
                 .toList();

@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q13JoinNames {
 
     static String joinNames(List<String> names) {
-        // TODO: write logic using streams
         String joinedNames = names.stream()
                                   .collect(Collectors.joining(", ", "[", "]"));
         return joinedNames;

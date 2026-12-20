@@ -16,7 +16,6 @@ import streams.common.Employee;
 public class Q20TopEarnerByDepartment {
 
     static Map<String, String> topEarners(List<Employee> employees) {
-        // TODO: write logic using streams
         Map<String, String> topEarners = employees.stream()
                 .collect(Collectors.groupingBy(
                     Employee::department,

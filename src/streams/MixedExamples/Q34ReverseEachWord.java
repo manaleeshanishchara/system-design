@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q34ReverseEachWord {
 
     static String reverseEachWord(String sentence) {
-        // TODO: write logic using streams
         return Arrays.stream(sentence.split(" "))
                 .map(word -> new StringBuilder(word).reverse().toString())
                 .collect(Collectors.joining(" "));

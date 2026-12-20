@@ -24,7 +24,6 @@ public class B13NumberStreams {
     // Answer:
     // return IntStream.range(start, end).boxed().toList();
     static List<Integer> numbersBefore(int start, int end) {
-        // TODO: write your code
         return IntStream.range(start, end).boxed().toList();
     }
 
@@ -35,7 +34,6 @@ public class B13NumberStreams {
     // Answer:
     // return IntStream.rangeClosed(start, end).boxed().toList();
     static List<Integer> numbersUpTo(int start, int end) {
-        // TODO: write your code
         return IntStream.rangeClosed(start, end).boxed().toList();
     }
 
@@ -46,8 +44,7 @@ public class B13NumberStreams {
     // Answer:
     // return IntStream.rangeClosed(1, count).mapToObj(i -> "Item " + i).toList();
     static List<String> makeLabels(int count) {
-        // TODO: write your code
-        return IntStream.rangeClosed(1, count).mapToObj(i -> "Item"+i).toList();
+        return IntStream.rangeClosed(1, count).mapToObj(i -> "Item "+i).toList();
     }
 
     // 4. mapToInt and sum
@@ -57,7 +54,6 @@ public class B13NumberStreams {
     // Answer:
     // return marks.stream().mapToInt(m -> m).sum();
     static int totalMarks(List<Integer> marks) {
-        // TODO: write your code
         return marks.stream().mapToInt(m -> m).sum();
     }
 
@@ -68,7 +64,6 @@ public class B13NumberStreams {
     // Answer:
     // return marks.stream().mapToInt(m -> m).average().orElse(0);
     static double averageMarks(List<Integer> marks) {
-        // TODO: write your code
         return marks.stream().mapToInt(m->m).average().orElse(0);
     }
 
@@ -80,7 +75,6 @@ public class B13NumberStreams {
     // IntSummaryStatistics stats = marks.stream().mapToInt(m -> m).summaryStatistics();
     // return stats.getMin() + " to " + stats.getMax();
     static String lowestToHighest(List<Integer> marks) {
-        // TODO: write your code
         IntSummaryStatistics stats = marks.stream().mapToInt(m->m).summaryStatistics();
         return stats.getMin() + " to "+stats.getMax();
     }

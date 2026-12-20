@@ -3,8 +3,6 @@ package DSA.EasyDSA.PalindromeString;
 public class PalindromeString {
 
     static boolean isPalindrome(String str) {
-        // TODO: write logic
-
         int left = 0;
         int right = str.length() - 1;
 

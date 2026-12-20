@@ -22,7 +22,6 @@ public class B03Set {
     // Answer:
     // return skills.add(skill);
     static boolean isNewSkill(Set<String> skills, String skill) {
-        // TODO: write your code
         return skills.add(skill);
     }
 
@@ -33,8 +32,7 @@ public class B03Set {
     // Answer:
     // return skills.contains(skill);
     static boolean hasSkill(Set<String> skills, String skill) {
-        // TODO: write your code
-        return false;
+        return skills.contains(skill);
     }
 
     // 3. remove
@@ -45,7 +43,6 @@ public class B03Set {
     // skills.remove(skill);
     // return skills;
     static Set<String> removeSkill(Set<String> skills, String skill) {
-        // TODO: write your code
         skills.remove(skill);
         return skills;
     }
@@ -60,7 +57,6 @@ public class B03Set {
     // result.addAll(second);
     // return result;
     static Set<Integer> inEither(Set<Integer> first, Set<Integer> second) {
-        // TODO: write your code
         Set<Integer> result = new HashSet<>(first);
         result.addAll(second);
         return result;
@@ -76,7 +72,6 @@ public class B03Set {
     // result.retainAll(second);
     // return result;
     static Set<Integer> inBoth(Set<Integer> first, Set<Integer> second) {
-        // TODO: write your code
         Set<Integer> result = new HashSet<>(first);
         result.retainAll(second);
         return result;
@@ -92,7 +87,6 @@ public class B03Set {
     // result.removeAll(second);
     // return result;
     static Set<Integer> onlyInFirst(Set<Integer> first, Set<Integer> second) {
-        // TODO: write your code
         Set<Integer> result = new HashSet<>(first);
         result.removeAll(second);
 
@@ -105,7 +99,6 @@ public class B03Set {
     // Answer:
     // skills.forEach(skill -> System.out.println(skill));
     static void printSkills(Set<String> skills) {
-        // TODO: write your code
         skills.forEach(skill -> System.out.println(skill));
     }
 

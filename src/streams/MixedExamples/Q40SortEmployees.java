@@ -16,7 +16,6 @@ import streams.common.Employee;
 public class Q40SortEmployees {
 
     static List<String> sortedNames(List<Employee> employees) {
-        // TODO: write logic using streams
         return employees.stream()
                 .sorted(Comparator.comparing(Employee::department)
                         .thenComparing(Comparator.comparing(Employee::salary).reversed()))

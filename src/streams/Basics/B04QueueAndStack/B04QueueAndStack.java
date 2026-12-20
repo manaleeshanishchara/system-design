@@ -24,9 +24,8 @@ public class B04QueueAndStack {
     // line.offer(name);
     // return line;
     static Queue<String> joinLine(Queue<String> line, String name) {
-        // TODO: write your code
         line.offer(name);
-        return null;
+        return line;
     }
 
     // 2. poll
@@ -37,8 +36,6 @@ public class B04QueueAndStack {
     // Answer:
     // return line.poll();
     static String serveNext(Queue<String> line) {
-        // TODO: write your code
-
         return line.poll();
     }
 
@@ -49,7 +46,6 @@ public class B04QueueAndStack {
     // Answer:
     // return line.peek();
     static String whoIsNext(Queue<String> line) {
-        // TODO: write your code
         return line.peek();
     }
 
@@ -62,7 +58,6 @@ public class B04QueueAndStack {
     // plates.push(plate);
     // return plates;
     static Deque<String> addPlate(Deque<String> plates, String plate) {
-        // TODO: write your code
         plates.push(plate);
         return plates;
     }
@@ -74,8 +69,6 @@ public class B04QueueAndStack {
     // Answer:
     // return plates.pop();
     static String takePlate(Deque<String> plates) {
-        // TODO: write your code
-
         return plates.pop();
     }
 
@@ -92,14 +85,13 @@ public class B04QueueAndStack {
     // }
     // return result;
     static List<Integer> smallestFirst(List<Integer> numbers) {
-        // TODO: write your code
         Queue<Integer> queue = new PriorityQueue<>(numbers);
         List<Integer> result = new ArrayList<>();
         while(!queue.isEmpty()){
             result.add(queue.poll());
         }
 
-        return null;
+        return result;
     }
 
     public static void main(String[] args) {

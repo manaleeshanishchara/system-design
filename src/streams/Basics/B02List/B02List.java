@@ -23,7 +23,6 @@ public class B02List {
     // names.add(name);
     // return names;
     static List<String> addName(List<String> names, String name) {
-        // TODO: write your code
         names.add(name);
         return names;
     }
@@ -36,7 +35,6 @@ public class B02List {
     // names.add(0, name);
     // return names;
     static List<String> addFirstName(List<String> names, String name) {
-        // TODO: write your code
         names.add(0, name);
         return names;
     }
@@ -48,7 +46,6 @@ public class B02List {
     // Answer:
     // return names.get(names.size() - 1);
     static String lastName(List<String> names) {
-        // TODO: write your code
         return names.get(names.size() - 1);
     }
 
@@ -60,7 +57,6 @@ public class B02List {
     // names.set(position, name);
     // return names;
     static List<String> replaceName(List<String> names, int position, String name) {
-        // TODO: write your code
         names.set(position, name);
         return names;
     }
@@ -73,7 +69,6 @@ public class B02List {
     // numbers.remove(position);
     // return numbers;
     static List<Integer> removeAt(List<Integer> numbers, int position) {
-        // TODO: write your code
         numbers.remove(position);
         return numbers;
     }
@@ -87,7 +82,6 @@ public class B02List {
     // numbers.remove(Integer.valueOf(number));
     // return numbers;
     static List<Integer> removeNumber(List<Integer> numbers, int number) {
-        // TODO: write your code
         numbers.remove(Integer.valueOf(number));
         return numbers;
     }
@@ -99,7 +93,6 @@ public class B02List {
     // Answer:
     // return names.contains(name);
     static boolean hasName(List<String> names, String name) {
-        // TODO: write your code
         return names.contains(name);
     }
 
@@ -110,7 +103,6 @@ public class B02List {
     // Answer:
     // return names.indexOf(name);
     static int positionOf(List<String> names, String name) {
-        // TODO: write your code
         return names.indexOf(name);
     }
 
@@ -122,7 +114,6 @@ public class B02List {
     // numbers.removeIf(n -> n < limit);
     // return numbers;
     static List<Integer> removeSmall(List<Integer> numbers, int limit) {
-        // TODO: write your code
         numbers.removeIf(n -> n < limit);
         return numbers;
     }
@@ -135,7 +126,6 @@ public class B02List {
     // numbers.replaceAll(n -> n * 2);
     // return numbers;
     static List<Integer> doubleAll(List<Integer> numbers) {
-        // TODO: write your code
         numbers.replaceAll(n -> n * 2);
         return numbers;
     }
@@ -148,7 +138,6 @@ public class B02List {
     // numbers.sort(Comparator.naturalOrder());
     // return numbers;
     static List<Integer> sortNumbers(List<Integer> numbers) {
-        // TODO: write your code
         numbers.sort(Comparator.naturalOrder());
         return numbers;
     }
@@ -161,7 +150,6 @@ public class B02List {
     // Answer:
     // return items.subList(0, count);
     static List<String> firstItems(List<String> items, int count) {
-        // TODO: write your code
         return items.subList(0, count);
     }
 
@@ -176,7 +164,6 @@ public class B02List {
     // }
     // return sum;
     static int sumWithLoop(List<Integer> numbers) {
-        // TODO: write your code
         int sum = 0;
         for (int number : numbers) {
             sum += number;
@@ -191,7 +178,6 @@ public class B02List {
     // Answer:
     // names.forEach(name -> System.out.println("Hi " + name));
     static void greetAll(List<String> names) {
-        // TODO: write your code
         names.forEach(name -> System.out.println("Hi " + name));
     }
 

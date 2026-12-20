@@ -3,8 +3,6 @@ package DSA.EasyDSA.PrimeCheck;
 public class PrimeCheck {
 
     static boolean isPrime(int n) {
-        // TODO: write logic
-
         if (n <= 1)
             return false;
         if (n <= 3)

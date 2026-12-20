@@ -13,7 +13,6 @@ import streams.common.Check;
 public class Q08GetPage {
 
     static List<String> getPage(List<String> items, int page, int size) {
-        // TODO: write logic using streams
         List<String> getPage = items.stream()
                                     .skip((page-1)*size)
                                     .limit(size)

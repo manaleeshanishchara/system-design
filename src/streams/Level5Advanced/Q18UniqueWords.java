@@ -16,7 +16,6 @@ import streams.common.Check;
 public class Q18UniqueWords {
 
     static List<String> uniqueWords(List<String> sentences) {
-        // TODO: write logic using streams
         List<String> uniqueWords = sentences.stream()
                                     .flatMap(s -> Arrays.stream(s.split("\\s+")))
                                     .filter(n -> !n.isEmpty())

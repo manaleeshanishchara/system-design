@@ -24,7 +24,6 @@ public class B08LambdaTypes {
     // Function<String, Integer> length = text -> text.length();
     // return length.apply(word);
     static int lengthOf(String word) {
-        // TODO: write your code
         Function<String, Integer> length = text -> text.length();
         return length.apply(word);
     }
@@ -38,7 +37,6 @@ public class B08LambdaTypes {
     // Predicate<Integer> even = n -> n % 2 == 0;
     // return even.test(number);
     static boolean isEven(int number) {
-        // TODO: write your code
         Predicate<Integer> even = n -> n % 2 == 0;
         return even.test(number);
     }
@@ -51,8 +49,8 @@ public class B08LambdaTypes {
     // Consumer<String> hello = person -> System.out.println("Hi " + person);
     // hello.accept(name);
     static void greet(String name) {
-        Consumer<String> hello = person -> System.out.println("Hi" + person);
-        // TODO: write your code
+        Consumer<String> hello = person -> System.out.println("Hi " + person);
+        hello.accept(name);
     }
 
     // 4. Supplier
@@ -63,7 +61,6 @@ public class B08LambdaTypes {
     // Supplier<String> guest = () -> "Guest";
     // return guest.get();
     static String defaultName() {
-        // TODO: write your code
         Supplier<String> guest = () -> "Guest";
         return guest.get();
     }
@@ -77,9 +74,8 @@ public class B08LambdaTypes {
     // BiFunction<Integer, Integer, Integer> sum = (a, b) -> a + b;
     // return sum.apply(first, second);
     static int add(int first, int second) {
-        // TODO: write your code
         BiFunction<Integer, Integer, Integer> sum = (a, b) -> a + b;
-        return 0;
+        return sum.apply(first, second);
     }
 
     public static void main(String[] args) {

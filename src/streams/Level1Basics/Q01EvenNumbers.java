@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q01EvenNumbers {
 
     static List<Integer> evenNumbers(List<Integer> numbers) {
-        // TODO: write logic using streams
         List<Integer> evenNumbers = numbers.stream()
                                             .filter(n -> n%2 ==0)
                                             .collect(Collectors.toList());

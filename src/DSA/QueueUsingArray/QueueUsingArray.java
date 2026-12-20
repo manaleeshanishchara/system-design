@@ -46,6 +46,29 @@ public class QueueUsingArray {
     }
 
     public static void main(String[] args) {
-        System.out.println("Hello from QueueUsingArray!");
+        QueueUsingArray queue = new QueueUsingArray();
+
+        queue.enqueue(10);
+        queue.enqueue(20);
+        queue.enqueue(30);
+
+        System.out.println("Size: " + queue.size());       // 3
+        System.out.println("Peek: " + queue.peek());       // 10
+        System.out.println("Dequeue: " + queue.dequeue()); // 10
+
+        queue.enqueue(40);
+        queue.enqueue(50); // wraps around to index 0, the free slot
+        queue.enqueue(60); // array is full, so it grows from 4 to 8
+
+        System.out.println("Size after growing: " + queue.size()); // 5
+        while (!queue.isEmpty()) {
+            System.out.println("Dequeue: " + queue.dequeue()); // 20, 30, 40, 50, 60
+        }
+
+        try {
+            queue.dequeue();
+        } catch (IllegalStateException e) {
+            System.out.println("Caught: " + e.getMessage());
+        }
     }
 }

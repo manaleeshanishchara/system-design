@@ -17,7 +17,6 @@ import streams.common.Employee;
 public class Q15NamesByDepartment {
 
     static Map<String, List<String>> namesByDepartment(List<Employee> employees) {
-        // TODO: write logic using streams
         Map<String, List<String>> namesByDepartment = employees.stream()
                 .collect(
                         Collectors.groupingBy(

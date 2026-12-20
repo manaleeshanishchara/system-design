@@ -13,18 +13,14 @@ import streams.common.Check;
 public class Q21MatchChecks {
 
     static boolean everyonePassed(List<Integer> marks) {
-        // TODO: write logic using streams
-
         return marks.stream().allMatch(mark -> mark >= 40);
     }
 
     static boolean anyoneGotFullMarks(List<Integer> marks) {
-        // TODO: write logic using streams
         return marks.stream().anyMatch(mark -> mark == 100);
     }
 
     static boolean noNegativeMarks(List<Integer> marks) {
-        // TODO: write logic using streams
         return marks.stream().noneMatch(mark -> mark < 0);
     }
 

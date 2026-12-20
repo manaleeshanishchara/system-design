@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q07TopThreeNumbers {
 
     static List<Integer> topThree(List<Integer> numbers) {
-        // TODO: write logic using streams
         List<Integer> topThree = numbers.stream()
                                         .distinct()
                                         .sorted(Comparator.reverseOrder())

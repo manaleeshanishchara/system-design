@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q31FibonacciStream {
 
     static List<Long> fibonacci(int n) {
-        // TODO: write logic using streams
         return Stream.iterate(new long[]{0,1}, f -> new long[]{f[1], f[0] + f[1]})
                 .limit(n)
                 .map(f -> f[0])

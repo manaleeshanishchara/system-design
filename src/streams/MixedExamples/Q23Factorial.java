@@ -13,7 +13,6 @@ import streams.common.Check;
 public class Q23Factorial {
 
     static long factorial(int n) {
-        // TODO: write logic using streams
         return LongStream.rangeClosed(1,n)
                 .reduce(1, (a,b) -> a*b);
     }

@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q32MinAndMax {
 
     static List<Integer> minAndMax(List<Integer> numbers) {
-        // TODO: write logic using streams
         return numbers.stream()
                 .collect(
                     Collectors.collectingAndThen(

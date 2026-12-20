@@ -12,7 +12,6 @@ import streams.common.Check;
 public class Q05UniqueSorted {
 
     static List<Integer> uniqueSorted(List<Integer> numbers) {
-        // TODO: write logic using streams
         List<Integer> uniqueSorted = numbers.stream()
                                             .distinct()
                                             .sorted()

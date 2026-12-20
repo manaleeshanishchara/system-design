@@ -15,8 +15,6 @@ import streams.common.Employee;
 public class Q12AverageSalary {
 
     static double averageSalary(List<Employee> employees, String department) {
-        // TODO: write logic using streams
-
         double salary = employees.stream()
                                  .filter(e -> e.department().equals(department))
                                  .mapToDouble(Employee::salary)

@@ -3,8 +3,6 @@ package DSA.EasyDSA.SimpleCalculator;
 public class SimpleCalculator {
 
     static double calculate(double a, double b, char operator) {
-        // TODO: write logic
-
         switch (operator) {
             case '+':
                 return a + b;

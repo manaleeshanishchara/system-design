@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q28WordLengths {
 
     static Map<String, Integer> wordLengths(List<String> words) {
-        // TODO: write logic using streams
         return words.stream()
                 .collect(Collectors.toMap(
                     word -> word, 

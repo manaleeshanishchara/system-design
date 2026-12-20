@@ -22,7 +22,6 @@ public class B09Optional {
     // Answer:
     // return Optional.of(name);
     static Optional<String> wrapName(String name) {
-        // TODO: write your code
         return Optional.of(name);
     }
 
@@ -34,7 +33,6 @@ public class B09Optional {
     // Answer:
     // return Optional.ofNullable(cities.get(name));
     static Optional<String> findCity(Map<String, String> cities, String name) {
-        // TODO: write your code
         return Optional.ofNullable(cities.get(name));
     }
 
@@ -44,7 +42,6 @@ public class B09Optional {
     // Answer:
     // return Optional.empty();
     static Optional<String> nothing() {
-        // TODO: write your code
         return Optional.empty();
     }
 
@@ -55,7 +52,6 @@ public class B09Optional {
     // Answer:
     // return name.isPresent();
     static boolean hasValue(Optional<String> name) {
-        // TODO: write your code
         return name.isPresent();
     }
 
@@ -65,8 +61,7 @@ public class B09Optional {
     // Answer:
     // name.ifPresent(value -> System.out.println("Hi " + value));
     static void greetIfPresent(Optional<String> name) {
-        // TODO: write your code
-        name.ifPresent(value -> System.out.println("HI" + value));
+        name.ifPresent(value -> System.out.println("Hi " + value));
     }
 
     // 6. map
@@ -76,7 +71,6 @@ public class B09Optional {
     // Answer:
     // return name.map(String::length);
     static Optional<Integer> nameLength(Optional<String> name) {
-        // TODO: write your code
         return name.map(String::length);
     }
 
@@ -87,7 +81,6 @@ public class B09Optional {
     // Answer:
     // return name.orElse("Guest");
     static String nameOrGuest(Optional<String> name) {
-        // TODO: write your code
         return name.orElse("Guest");
     }
 
@@ -100,8 +93,7 @@ public class B09Optional {
     // return name.orElseThrow(() -> new IllegalArgumentException("Name is
     // missing"));
     static String nameOrError(Optional<String> name) {
-        // TODO: write your code
-        return name.orElseThrow(() -> new IllegalArgumentException("name is empty!"));
+        return name.orElseThrow(() -> new IllegalArgumentException("Name is missing"));
     }
 
     public static void main(String[] args) {

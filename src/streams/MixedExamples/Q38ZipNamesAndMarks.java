@@ -15,7 +15,6 @@ import streams.common.Check;
 public class Q38ZipNamesAndMarks {
 
     static List<String> zip(List<String> names, List<Integer> marks) {
-        // TODO: write logic using streams
         return IntStream.range(0, Math.min(names.size(), marks.size()))
                 .mapToObj(i -> names.get(i) + "=" + marks.get(i))
                 .toList();

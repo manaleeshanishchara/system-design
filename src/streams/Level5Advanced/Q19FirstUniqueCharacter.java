@@ -17,7 +17,6 @@ import streams.common.Check;
 public class Q19FirstUniqueCharacter {
 
     static Optional<Character> firstUniqueCharacter(String text) {
-        // TODO: write logic using streams
         Optional<Character> firstUnique = text.chars()
                                                 .mapToObj(c -> (char) c)
                                                 .collect(

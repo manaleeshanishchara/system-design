@@ -24,8 +24,8 @@ public class B01HashMap {
     // stock.put(fruit, quantity);
     // return stock;
     static Map<String, Integer> saveQuantity(Map<String, Integer> stock, String fruit, int quantity) {
-        // TODO: write your code
-        return null;
+        stock.put(fruit, quantity);
+        return stock;
     }
 
     // 2. get
@@ -35,8 +35,7 @@ public class B01HashMap {
     // Answer:
     // return stock.get(fruit);
     static Integer findQuantity(Map<String, Integer> stock, String fruit) {
-        // TODO: write your code
-        return null;
+        return stock.get(fruit);
     }
 
     // 3. getOrDefault
@@ -46,8 +45,7 @@ public class B01HashMap {
     // Answer:
     // return stock.getOrDefault(fruit, 0);
     static int quantityOrZero(Map<String, Integer> stock, String fruit) {
-        // TODO: write your code
-        return 0;
+        return stock.getOrDefault(fruit, 0);
     }
 
     // 4. containsKey
@@ -57,8 +55,7 @@ public class B01HashMap {
     // Answer:
     // return stock.containsKey(fruit);
     static boolean hasFruit(Map<String, Integer> stock, String fruit) {
-        // TODO: write your code
-        return false;
+        return stock.containsKey(fruit);
     }
 
     // 5. remove
@@ -69,8 +66,8 @@ public class B01HashMap {
     // stock.remove(fruit);
     // return stock;
     static Map<String, Integer> removeFruit(Map<String, Integer> stock, String fruit) {
-        // TODO: write your code
-        return null;
+        stock.remove(fruit);
+        return stock;
     }
 
     // 6. putIfAbsent
@@ -82,7 +79,6 @@ public class B01HashMap {
     // stock.putIfAbsent(fruit, quantity);
     // return stock;
     static Map<String, Integer> addIfNew(Map<String, Integer> stock, String fruit, int quantity) {
-        // TODO: write your code
         stock.putIfAbsent(fruit, quantity);
         return stock;
     }
@@ -98,7 +94,6 @@ public class B01HashMap {
     // }
     // return counts;
     static Map<String, Integer> countWords(List<String> words) {
-        // TODO: write your code
         Map<String, Integer> counts = new HashMap<>();
         for(String word : words){
             counts.merge(word, 1, Integer::sum);
@@ -118,7 +113,6 @@ public class B01HashMap {
     // }
     // return groups;
     static Map<Character, List<String>> groupByFirstLetter(List<String> names) {
-        // TODO: write your code
         Map<Character, List<String>> groups = new HashMap<>();
         for(String name : names){
             groups.computeIfAbsent(name.charAt(0), letter -> new ArrayList<>()).add(name);
@@ -135,9 +129,8 @@ public class B01HashMap {
     // stock.computeIfPresent(fruit, (key, quantity) -> quantity - 1);
     // return stock;
     static Map<String, Integer> sellOne(Map<String, Integer> stock, String fruit) {
-        // TODO: write your code
         stock.computeIfPresent(fruit, (key, quantity) -> quantity - 1);
-        return null;
+        return stock;
     }
 
     // 10. keySet
@@ -147,7 +140,6 @@ public class B01HashMap {
     // Answer:
     // return stock.keySet();
     static Set<String> allFruits(Map<String, Integer> stock) {
-        // TODO: write your code
         return stock.keySet();
     }
 
@@ -162,7 +154,6 @@ public class B01HashMap {
     // }
     // return total;
     static int totalQuantity(Map<String, Integer> stock) {
-        // TODO: write your code
         return stock.values().stream().mapToInt(Integer::intValue).sum();
     }
 
@@ -180,7 +171,6 @@ public class B01HashMap {
     // }
     // return result;
     static List<String> fruitsWithMoreThan(Map<String, Integer> stock, int limit) {
-        // TODO: write your code
         return stock.entrySet().stream()
                 .filter(entry -> entry.getValue() > limit)
                 .map(Map.Entry::getKey)
@@ -194,7 +184,6 @@ public class B01HashMap {
     // stock.forEach((fruit, quantity) -> System.out.println(fruit + " x " + quantity));
     static void printStock(Map<String, Integer> stock) {
         stock.forEach((fruit, quantity) -> System.out.println(fruit + " x " + quantity ));
-        // TODO: write your code
     }
 
     public static void main(String[] args) {

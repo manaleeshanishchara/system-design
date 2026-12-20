@@ -12,7 +12,6 @@ public class Fibonacci {
             first = second;
             second = temp;
         }
-        // TODO: write logic
     }
 
     public static void main(String[] args) {

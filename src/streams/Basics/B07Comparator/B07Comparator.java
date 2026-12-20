@@ -22,7 +22,6 @@ public class B07Comparator {
     // Answer:
     // return numbers.stream().sorted(Comparator.naturalOrder()).toList();
     static List<Integer> smallToLarge(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().sorted(Comparator.naturalOrder()).toList();
     }
 
@@ -33,7 +32,6 @@ public class B07Comparator {
     // Answer:
     // return numbers.stream().sorted(Comparator.reverseOrder()).toList();
     static List<Integer> largeToSmall(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().sorted(Comparator.reverseOrder()).toList();
     }
 
@@ -46,7 +44,6 @@ public class B07Comparator {
     //         .map(Employee::name)
     //         .toList();
     static List<String> namesAToZ(List<Employee> employees) {
-        // TODO: write your code
         return employees.stream()
                 .sorted(Comparator.comparing(Employee::name))
                 .map(Employee::name)
@@ -60,7 +57,6 @@ public class B07Comparator {
     // Answer:
     // return words.stream().sorted(Comparator.comparingInt(String::length)).toList();
     static List<String> shortestFirst(List<String> words) {
-        // TODO: write your code
         return words.stream().sorted(Comparator.comparingInt(String::length)).toList();
     }
 
@@ -71,7 +67,6 @@ public class B07Comparator {
     // Answer:
     // return words.stream().sorted(Comparator.comparingInt(String::length).reversed()).toList();
     static List<String> longestFirst(List<String> words) {
-        // TODO: write your code
         return words.stream().sorted(Comparator.comparingInt(String::length).reversed()).toList();
     }
 
@@ -86,7 +81,6 @@ public class B07Comparator {
     //                 .thenComparing(Comparator.naturalOrder()))
     //         .toList();
     static List<String> shortestThenAToZ(List<String> words) {
-        // TODO: write your code
         return words.stream()
                 .sorted(Comparator.comparingInt(String::length)
                         .thenComparing(Comparator.naturalOrder()))

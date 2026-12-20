@@ -22,7 +22,6 @@ public class B05Strings {
     // Answer:
     // return text.length();
     static int countCharacters(String text) {
-        // TODO: write your code
         return text.length();
     }
 
@@ -33,7 +32,6 @@ public class B05Strings {
     // Answer:
     // return text.charAt(text.length() - 1);
     static char lastCharacter(String text) {
-        // TODO: write your code
         return text.charAt(text.length() - 1);
     }
 
@@ -44,7 +42,6 @@ public class B05Strings {
     // Answer:
     // return text.substring(0, 3);
     static String firstThree(String text) {
-        // TODO: write your code
         return text.substring(0, 3);
     }
 
@@ -55,7 +52,6 @@ public class B05Strings {
     // Answer:
     // return sentence.split("\\s+");
     static String[] toWords(String sentence) {
-        // TODO: write your code
         return sentence.split("\\s+");
     }
 
@@ -66,7 +62,6 @@ public class B05Strings {
     // Answer:
     // return String.join("-", words);
     static String joinWithDash(List<String> words) {
-        // TODO: write your code
         return String.join("-", words);
     }
 
@@ -77,8 +72,7 @@ public class B05Strings {
     // Answer:
     // return text.contains("Java");
     static boolean mentionsJava(String text) {
-        // TODO: write your code
-        return text.contains(text);
+        return text.contains("Java");
     }
 
     // 7. replace
@@ -88,7 +82,6 @@ public class B05Strings {
     // Answer:
     // return text.replace(" ", "-");
     static String spacesToDashes(String text) {
-        // TODO: write your code
         return text.replace(" ", "-");
     }
 
@@ -99,8 +92,7 @@ public class B05Strings {
     // Answer:
     // return text.isBlank();
     static boolean hasNoText(String text) {
-        // TODO: write your code
-        return false;
+        return text.isBlank();
     }
 
     // 9. strip
@@ -110,7 +102,6 @@ public class B05Strings {
     // Answer:
     // return text.strip();
     static String removeOuterSpaces(String text) {
-        // TODO: write your code
         return text.strip();
     }
 
@@ -121,7 +112,6 @@ public class B05Strings {
     // Answer:
     // return text.repeat(times);
     static String repeatText(String text, int times) {
-        // TODO: write your code
         return text.repeat(times);
     }
 

@@ -14,7 +14,6 @@ import streams.common.Check;
 public class Q37AllCombinations {
 
     static List<String> combinations(List<String> sizes, List<String> colours) {
-        // TODO: write logic using streams
         return sizes.stream()
                 .flatMap(size -> colours.stream().map(colour -> size + "-" + colour))
                 .toList();

@@ -3,8 +3,6 @@ package DSA.EasyDSA.ReverseNumber;
 public class ReverseNumber {
 
     static int reverse(int n) {
-        // TODO: write logic
-
         long reversed = 0;
 
         while (n != 0) {

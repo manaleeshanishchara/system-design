@@ -17,7 +17,6 @@ import streams.common.Check;
 public class Q26GroupAnagrams {
 
     static List<List<String>> groupAnagrams(List<String> words) {
-        // TODO: write logic using streams
         return new ArrayList<>(
             words.stream()
                 .collect(Collectors.groupingBy(

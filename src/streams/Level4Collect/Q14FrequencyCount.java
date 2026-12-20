@@ -18,7 +18,6 @@ import streams.common.Check;
 public class Q14FrequencyCount {
 
     static Map<Integer, Long> countFrequency(List<Integer> numbers) {
-        // TODO: write logic using streams
         Map<Integer, Long> freq = numbers.stream()
                                          .collect(Collectors.groupingBy(Function.identity(), HashMap::new, Collectors.counting()));
         

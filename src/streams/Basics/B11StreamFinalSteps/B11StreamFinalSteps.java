@@ -21,7 +21,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // names.stream().forEach(name -> System.out.println(name));
     static void printAll(List<String> names) {
-        // TODO: write your code
         names.stream().forEach(name -> System.out.println(name));
     }
 
@@ -32,7 +31,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return numbers.stream().map(n -> n + 1).toList();
     static List<Integer> addOne(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().map(n -> n + 1).toList();
     }
 
@@ -43,7 +41,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return numbers.stream().reduce(0, (a, b) -> a + b);
     static int sum(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().reduce(0, (a, b) -> a + b);
     }
 
@@ -54,7 +51,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return numbers.stream().filter(n -> n > limit).count();
     static long countBiggerThan(List<Integer> numbers, int limit) {
-        // TODO: write your code
         return numbers.stream().filter(n -> n > limit).count();
     }
 
@@ -65,7 +61,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return numbers.stream().min(Comparator.naturalOrder());
     static Optional<Integer> smallest(List<Integer> numbers) {
-        // TODO: write your code
         return numbers.stream().min(Comparator.naturalOrder());
     }
 
@@ -76,7 +71,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return words.stream().max(Comparator.comparingInt(String::length));
     static Optional<String> longestWord(List<String> words) {
-        // TODO: write your code
         return words.stream().max(Comparator.comparingInt(String::length));
     }
 
@@ -87,7 +81,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return marks.stream().anyMatch(m -> m < 40);
     static boolean anyoneFailed(List<Integer> marks) {
-        // TODO: write your code
         return marks.stream()
                     .anyMatch(m -> m < 40);
     }
@@ -99,7 +92,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return marks.stream().allMatch(m -> m >= 40);
     static boolean everyonePassed(List<Integer> marks) {
-        // TODO: write your code
         return marks.stream().allMatch(m -> m >= 40);
     }
 
@@ -110,8 +102,7 @@ public class B11StreamFinalSteps {
     // Answer:
     // return numbers.stream().noneMatch(n -> n < 0);
     static boolean noNegatives(List<Integer> numbers) {
-        // TODO: write your code
-        return false;
+        return numbers.stream().noneMatch(n -> n < 0);
     }
 
     // 10. findFirst
@@ -122,7 +113,6 @@ public class B11StreamFinalSteps {
     // Answer:
     // return numbers.stream().filter(n -> n > limit).findFirst();
     static Optional<Integer> firstBiggerThan(List<Integer> numbers, int limit) {
-        // TODO: write your code
         return numbers.stream().filter(n -> n > limit).findFirst();
     }
 

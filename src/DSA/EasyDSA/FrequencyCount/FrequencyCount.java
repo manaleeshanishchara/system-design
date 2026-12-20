@@ -6,7 +6,6 @@ import java.util.Map;
 public class FrequencyCount {
 
     static void countFrequency(int[] arr) {
-        // TODO: write logic
         Map<Integer, Integer> frequencyMap = new HashMap<>();
 
         for (int val : arr) {
